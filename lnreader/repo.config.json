@@ -1,0 +1,29 @@
+{
+  "branch": "main",
+  "plugins": [
+    {
+      "file": "lnreader/.js/src/plugins/chinese/czbooks.js",
+      "icon": "src/cn/czbooks/icon.png",
+      "iconUrl": "https://czbooks.net/favicon.ico",
+      "id": "czbooks",
+      "lang": "Bahasa Indonesia",
+      "name": "Czbooks 小說狂人",
+      "site": "https://czbooks.net/",
+      "source": "lnreader/plugins/chinese/czbooks.ts",
+      "version": "1.0.0"
+    },
+    {
+      "file": "lnreader/.js/src/plugins/english/fenrirealm.js",
+      "icon": "src/en/fenrirealm/icon.png",
+      "iconUrl": "https://fenrirealm.com/img/logo/fenrir-logo.webp",
+      "id": "fenrirealm",
+      "lang": "Bahasa Indonesia",
+      "name": "FenriRealm",
+      "site": "https://fenrirealm.com/",
+      "source": "lnreader/plugins/english/fenrirealm.ts",
+      "version": "1.0.0"
+    }
+  ],
+  "repo": "plugin-novel",
+  "username": "zonalabs"
+}
